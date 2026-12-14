@@ -1,7 +1,7 @@
 # Airbnb 🏨 | Hotel Price Comparison & Vacation Booking Platform
 
 > **Enhanced from full-stack Airbnb Clone**  
-> **Original GitHub Repository URL:** [https://github.com/SashenJayathilaka/Airbnb-Build](https://github.com/SashenJayathilaka/Airbnb-Build)
+
 
 ---
 
